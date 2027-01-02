@@ -7,7 +7,7 @@
 - サーバー: C#（.NET 11、ASP.NET Core Minimal API）
 - 画面: React（TypeScript）、Vite、pnpm
 - DB: SQLite（EF Core）
-- テスト: xUnit（バックエンドのみ）
+- テスト: xUnit（バックエンド）、Playwright（大事な操作の E2E テスト。まだ入っていない）
 - Lint・フォーマッタ: Biome（画面）、dotnet format（C#）
 - 動かす場所: 配置先のサーバー（#9）
 
